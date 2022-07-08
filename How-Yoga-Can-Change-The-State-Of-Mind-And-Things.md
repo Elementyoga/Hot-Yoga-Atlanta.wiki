@@ -64,8 +64,11 @@
 
 <h2>Our Profile &#8211;</h2>
 
+<p><strong><a href="https://www.facebook.com/Elementyogaatl/" target="_blank" rel="noreferrer noopener">Facebook</a></strong> | <strong><a href="https://www.instagram.com/elementyoga.atl/" target="_blank" rel="noreferrer noopener">Instagram</a></strong> | <strong><a href="https://www.behance.net/elementyoga" target="_blank" rel="noreferrer noopener">Behance</a></strong> | <strong><a href="https://medium.com/@elementyoga06" target="_blank" rel="noreferrer noopener">Medium</a></strong></p>
 
 <h2>Get to know also more about our Services</h2>
+
+<p><strong><a href="https://www.elementyogaatl.com/teachers" target="_blank" rel="noreferrer noopener">Beginner Yoga Atlanta</a></strong> | <strong><a href="https://www.elementyogaatl.com/studio-etiquette" target="_blank" rel="noreferrer noopener">Yoga Studio Near Me</a></strong> | <strong><a href="https://www.elementyogaatl.com/classes" target="_blank" rel="noreferrer noopener">Best Yoga Studio Atlanta</a></strong> | <strong><a href="https://www.elementyogaatl.com/studio-etiquette" target="_blank" rel="noreferrer noopener">Best Yoga Studio Near Me</a></strong> | <strong><a href="https://www.elementyogaatl.com/teachertraining">Yoga Teacher Training Atlanta, GA</a></strong> | <strong><a href="https://www.elementyogaatl.com/" target="_blank" rel="noreferrer noopener">Top Yoga Center Atlanta</a></strong> | <strong><a href="https://www.elementyogaatl.com/studio-etiquette" target="_blank" rel="noreferrer noopener">Yoga Studio Atlanta</a></strong> | <strong><a href="https://www.elementyogaatl.com/teachers" target="_blank" rel="noreferrer noopener">Best Yoga Studios Atlanta GA</a></strong></p>
 
 <h2>Contact Info:</h2>
 
